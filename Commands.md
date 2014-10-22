@@ -12,6 +12,7 @@ All commands included in Advanced Portals are listed below along with their perm
 ## Contents
 * <a href="#portal-commands">Portals</a>
 * <a href="#destination-commands">Destinations</a>
+* <a href="#other-commands">Other Commands</a>
 
 
 ## Portals <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
@@ -56,13 +57,22 @@ All commands included in Advanced Portals are listed below along with their perm
     <th>Description</td>
 </tr>
 <tr>
-    <td>Destination help</td>
-    <td>AdvancedPortals.Help</td>
-    <td>Display help</td>
+    <td>destination create &lt;name&gt;</td>
+    <td>advancedportals.createportal</td>
+    <td>This commands creates a new destination with the location data from your player(your player position and direction your facing).</td>
+</tr>
+</table>
+
+## Other Commands <a name="wiki-other-commands"></a> <a href="#index">(top)</a></h3>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
 </tr>
 <tr>
-    <td>Destination create &lt;name&gt;</td>
-    <td>AdvancedPortals.CreatePortal</td>
-    <td>This commands creates a new destination with the location data from your player(your player position and direction your facing).</td>
+    <td>warp &lt;name&gt;</td>
+    <td>none</td>
+    <td>Display help</td>
 </tr>
 </table>
