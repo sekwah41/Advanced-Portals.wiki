@@ -15,11 +15,11 @@ All commands included in Advanced Portals are listed below along with their perm
 
 
 ## Portals <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
-<table width="140%">
+<table width="100%">
 <tr>
     <th width="35%">Command</td>
     <th width="25%">Permission</td>
-    <th width="100%">Description</td>
+    <th>Description</td>
 </tr>
 <tr>
     <td>Portals help</td>
