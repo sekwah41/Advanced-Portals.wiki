@@ -47,6 +47,11 @@ All commands included in Advanced Portals are listed below along with their perm
     <td>advancedportals.createportal</td>
     <td>After the command is entered, punch inside a portal region and you will select that portal</td>
 </tr>
+<tr>
+    <td>portal remove &lt;name&gt;</td>
+    <td>advancedportals.removeportal</td>
+    <td>Enter this command to destroy portals.</td>
+</tr>
 </table>
 
 ## Destinations <a name="wiki-destination-commands"></a> <a href="#index">(top)</a></h3>
