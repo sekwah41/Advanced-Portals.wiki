@@ -50,7 +50,7 @@ All commands included in Advanced Portals are listed below along with their perm
 <tr>
     <td>portal remove &lt;name&gt;</td>
     <td>advancedportals.removeportal</td>
-    <td>Enter this command to destroy portals.</td>
+    <td>Enter this command to destroy a portal with a set name.</td>
 </tr>
 </table>
 
