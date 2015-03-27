@@ -107,8 +107,8 @@ Tags to be used in the **/portal create** command
     <td>Same as destination</td>
 </tr>
 <tr>
-    <td>triggerBlock</td>
-    <td>triggerBlock:AIR</td>
+    <td>triggerblock</td>
+    <td>triggerblock:AIR</td>
     <td>Sets the material of the trigger block of the portal</td>
 </tr>
 <tr>
