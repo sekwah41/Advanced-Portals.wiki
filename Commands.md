@@ -13,6 +13,7 @@ All commands included in Advanced Portals are listed below along with their perm
 * <a href="#portal-commands">Portals</a>
 * <a href="#destination-commands">Destinations</a>
 * <a href="#other-commands">Other Commands</a>
+* <a href="#portal-tags">Portal Tags</a>
 
 
 ## Portals <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
@@ -79,5 +80,45 @@ All commands included in Advanced Portals are listed below along with their perm
     <td>warp &lt;name&gt;</td>
     <td>none</td>
     <td>Display help</td>
+</tr>
+</table>
+
+## Portal Tags <a name="wiki-portal-tags"></a> <a href="#index">(top)</a></h3>
+Tags to be used in the /portal create command
+<table width="100%">
+<tr>
+    <th width="35%">Tag</td>
+    <th width="25%">Example</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td>name</td>
+    <td>name:TestPortal</td>
+    <td>Sets the name for the portal</td>
+</tr>
+<tr>
+    <td>destination</td>
+    <td>destination:spawn</td>
+    <td>Sets destination of the portal</td>
+</tr>
+<tr>
+    <td>desti</td>
+    <td>desti:TestPortal</td>
+    <td>Same as destination</td>
+</tr>
+<tr>
+    <td>triggerBlock</td>
+    <td>triggerBlock:AIR</td>
+    <td>Sets the material of the trigger block of the portal</td>
+</tr>
+<tr>
+    <td>bungee</td>
+    <td>bungee:Lobby1</td>
+    <td>Specifies which server to send the player too if connected through bungee</td>
+</tr>
+<tr>
+    <td>permission</td>
+    <td>permission:testingPerms.testportal</td>
+    <td>Sets what permission you need to use the portal(can be customised to anything)</td>
 </tr>
 </table>
