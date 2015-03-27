@@ -78,7 +78,7 @@ All commands included in Advanced Portals are listed below along with their perm
 </tr>
 <tr>
     <td>warp &lt;name&gt;</td>
-    <td>none</td>
+    <td>none(will be changed soon)</td>
     <td>Display help</td>
 </tr>
 </table>
