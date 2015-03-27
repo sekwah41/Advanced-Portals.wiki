@@ -84,7 +84,7 @@ All commands included in Advanced Portals are listed below along with their perm
 </table>
 
 ## Portal Tags <a name="wiki-portal-tags"></a> <a href="#index">(top)</a></h3>
-Tags to be used in the /portal create command
+Tags to be used in the **/portal create** command
 <table width="100%">
 <tr>
     <th width="35%">Tag</td>
