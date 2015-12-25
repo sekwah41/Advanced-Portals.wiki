@@ -123,7 +123,7 @@ Tags to be used in the **/portal create** command
 </tr>
 <tr>
     <td>command</td>
-    <td>command:"kick @player"</td>
+    <td>command:"#kick @player"</td>
     <td>Can type whatever command you want, can contain spaces if quote marks are used. If the command starts with '#' the server will execute it and if it starts with '!' the player will execute it with the permissions of an op.</td>
 </tr>
 </table>
