@@ -39,7 +39,7 @@ All commands included in Advanced Portals are listed below along with their perm
     <td>This gives you the mighty portal axe, if UseOnlyServerMadeAxe is true then this one will still work but the normal iron axe will still be available to be used in survival for admins(instead of trying to always make portals)</td>
 </tr>
 <tr>
-    <td>portal portal</td>
+    <td>portal portalblock</td>
     <td>advancedportals.createportal</td>
     <td>Gives you a portal block that you can build with(if the rotation is wrong place one next to it and then replace it to get the right rotation)</td>
 </tr>
