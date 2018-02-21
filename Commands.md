@@ -16,7 +16,7 @@ All commands included in Advanced Portals are listed below along with their perm
 * <a href="#portal-tags--top">Portal Tags</a>
 
 
-## Portals <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
+## Portal Commands <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -55,7 +55,7 @@ All commands included in Advanced Portals are listed below along with their perm
 </tr>
 </table>
 
-## Destinations <a name="wiki-destination-commands"></a> <a href="#index">(top)</a></h3>
+## Destination Commands <a name="wiki-destination-commands"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
