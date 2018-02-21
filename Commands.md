@@ -10,10 +10,10 @@ All commands included in Advanced Portals are listed below along with their perm
 
 <a name="wiki-index"></a>
 ## Contents
-* <a href="#portal-commands">Portals</a>
-* <a href="#destination-commands">Destinations</a>
-* <a href="#other-commands">Other Commands</a>
-* <a href="#portal-tags">Portal Tags</a>
+* <a href="#portal-commands--top">Portals</a>
+* <a href="#destination-commands--top">Destinations</a>
+* <a href="#other-commands--top">Other Commands</a>
+* <a href="#portal-tags--top">Portal Tags</a>
 
 
 ## Portals <a name="wiki-portal-commands"></a> <a href="#index">(top)</a></h3>
