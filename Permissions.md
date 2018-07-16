@@ -13,11 +13,11 @@
 </tr>
 <tr>
     <td>advancedportals.createportal.commandlevel.*</td>
-    <td>Allows you to increase the users level temporaily to op</td>
+    <td>Gives access to all level raisers</td>
 </tr>
 <tr>
     <td>advancedportals.createportal.commandlevel.op</td>
-    <td>Gives access to all level raisers</td>
+    <td>Allows you to increase the users level temporaily to OP</td>
 </tr>
 <tr>
     <td>advancedportals.createportal.commandlevel.perms</td>
