@@ -18,7 +18,7 @@ All commands included in Advanced Portals are listed below along with their perm
 ## Portal Commands [(top)](#Contents)
 |Command|Permission|Description|
 |--- |--- |--- |
-|Portals help|`advancedportals.help`|Display help.|
+|`/portals help`|`advancedportals.help`|Display help.|
 |`/portal create name: desti:`|`advancedportals.createportal`|This command is used to create a portal and set where it will teleport you to, although you will have to create a destination for the portal to actually let anyone through! After `/portal create` you can list the variables for the portal in any order but you can not have any spaces in variables or between the variable type the string so `name:testportal` is read ok but `name:test portal` will make a portal called `test` and `name: testportal` will just ignore the name altogether.|
 |`/portal selector`|advancedportals.createportal|This gives you the mighty portal axe, if `UseOnlyServerMadeAxe` is `true` then this one will still work but the normal iron axe will still be available to be used in survival for admins(instead of trying to always make portals)|
 |`/portal portalblock`|`advancedportals.createportal`|Gives you a portal block that you can build with(if the rotation is wrong place one next to it and then replace it to get the right rotation)|
