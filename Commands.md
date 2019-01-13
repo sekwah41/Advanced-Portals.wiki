@@ -11,7 +11,7 @@ All commands included in Advanced Portals are listed below along with their perm
 ## Contents
 * [Portals](#portal-commands-top)
 * [Destinations](#destination-commands-top)
-* [Other Commands](#other-commands-top)
+* [Other Commands (currently nothing)](#other-commands-top)
 * [Portal Tags](#portal-tags-top)
 
 
@@ -35,7 +35,7 @@ All commands included in Advanced Portals are listed below along with their perm
 ## Other Commands [(top)](#Contents)
 |Command|Permission|Description|
 |--- |--- |--- |
-|`/awarp|none(will be changed soon)|Display help|
+|`/awarp`|none(will be changed soon)|Display help|
 
 
 ## Portal Tags [(top)](#Contents)
