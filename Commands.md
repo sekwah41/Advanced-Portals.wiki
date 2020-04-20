@@ -13,6 +13,7 @@ All commands included in Advanced Portals are listed below along with their perm
 * [Destinations](#destination-commands-top)
 * [Other Commands (currently nothing)](#other-commands-top)
 * [Portal Tags](#portal-tags-top)
+* [Command Tag Flags](#command-tag-flags-top)
 
 
 ## Portal Commands [(top)](#Contents)
@@ -51,8 +52,9 @@ Tags to be used in the `/portal create` command
 | `triggerblock` | `triggerblock:AIR`                   | Sets the material of the trigger block of the portal  |
 | `bungee`       | `bungee:Lobby1`                      | Specifies which server to send the player too if connected through bungee  |
 | `permission`   | `permission:testingPerms.testportal` | Sets what permission you need to use the portal(can be customised to anything)  |
-| `command`      | `command:"#say @player is a legend"` | Whatever is typed in here the player will execute as a command, there are a number of tags you can use listed below to alter the execution. If you want to use a command with spaces make sure to surround it with `"` quotation marks. |
+| `command`      | `command:"#say @player is a legend"` | Whatever is typed in here the player will execute as a command, there are a number of flags you can use listed below to alter the execution. If you want to use a command with spaces make sure to surround it with `"` quotation marks. |
 
+## Command Tag Flags [(top)](#Contents)
 You can only use one of these at the start of a command tag.
 | Command Arg | Effect|
 |-------------|-------|
