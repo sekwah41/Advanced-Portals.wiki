@@ -1,5 +1,9 @@
 All commands included in Advanced Portals are listed below along with their permission.
 
+# [MORE UP TO DATE DOCUMENTATION CAN BE FOUND HERE](https://www.guilded.gg/Sekwah/groups/MDqAZyrD/channels/72ffdaa3-9273-4722-bf47-b75408b371af/docs/1807463914)
+
+Though while it may be incomplete for now you can find the old documentation here.
+
 **Here are some things you should know about the table below!**
 * Arguments surrounded with `<>` are required
 * Arguments surrounded with `[]` are optional
